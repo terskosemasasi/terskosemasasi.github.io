@@ -1,0 +1,12 @@
+:root{color-scheme:light dark;--bg:light-dark(#F4F0E8,#111418);--ink:light-dark(#1A1D22,#ECE6DA);--mute:light-dark(#5E5A52,#9AA1AA);--amber:light-dark(#9C5C12,#E0953A);--line:light-dark(#D8D0C2,#2B3139)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans","Segoe UI",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px 32px}
+h1{font-size:38px;line-height:1.1;margin:8px 0 4px}
+h2{font-size:21px;margin:32px 0 8px}
+a{color:var(--amber)}
+.logo{border-radius:50%;display:block}
+.slogan{color:var(--amber);font-weight:600;margin-top:0}
+.tarih{color:var(--mute);font-size:14px}
+.en{border-top:1px solid var(--line);margin-top:40px;padding-top:8px}
+footer{max-width:720px;margin:0 auto;padding:0 20px 40px;color:var(--mute);font-size:14px}

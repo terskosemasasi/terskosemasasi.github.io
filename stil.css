@@ -1,12 +1,20 @@
-:root{color-scheme:light dark;--bg:light-dark(#F4F0E8,#111418);--ink:light-dark(#1A1D22,#ECE6DA);--mute:light-dark(#5E5A52,#9AA1AA);--amber:light-dark(#9C5C12,#E0953A);--line:light-dark(#D8D0C2,#2B3139)}
+:root{color-scheme:dark;--bg:#0b1426;--ink:#f0e8d6;--mute:#9db0c8;--amber:#ffc56b;--line:#2a3f60}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans","Segoe UI",system-ui,sans-serif}
-main{max-width:720px;margin:0 auto;padding:48px 20px 32px}
-h1{font-size:38px;line-height:1.1;margin:8px 0 4px}
-h2{font-size:21px;margin:32px 0 8px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans","Segoe UI",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 32px}
+h1,h2{font-family:Constantia,Georgia,"Times New Roman",serif}
+h1{font-size:40px;line-height:1.1;margin:8px 0 4px}
+h2{font-size:23px;margin:36px 0 8px}
 a{color:var(--amber)}
-.logo{border-radius:50%;display:block}
-.slogan{color:var(--amber);font-weight:600;margin-top:0}
-.tarih{color:var(--mute);font-size:14px}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.kapak{display:block;width:100%;height:clamp(150px,25vw,400px);object-fit:cover;object-position:78% 50%}
+.kimlik{display:flex;align-items:center;gap:20px;margin-bottom:24px}
+.logo{border-radius:50%;display:block;flex:none}
+.slogan{color:var(--amber);margin:0}
+.dugmeler{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+.dugme{background:var(--amber);color:#14233f;font-weight:600;text-decoration:none;padding:11px 20px;border-radius:8px}
+.dugme.ikincil{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--mute)}
+.tarih,.not{color:var(--mute);font-size:15px}
 .en{border-top:1px solid var(--line);margin-top:40px;padding-top:8px}
-footer{max-width:720px;margin:0 auto;padding:0 20px 40px;color:var(--mute);font-size:14px}
+footer{max-width:720px;margin:0 auto;padding:0 20px 40px;color:var(--mute);font-size:15px}
+@media(max-width:480px){.kimlik{gap:14px}.logo{width:80px;height:80px}h1{font-size:30px}}
